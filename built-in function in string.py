@@ -1,4 +1,4 @@
-#BUILD-IN FUNCTIONS IN STRING
+# BUILD-IN FUNCTIONS IN STRING
 
 #sentance="the python programming is simple)
 
