@@ -1,4 +1,4 @@
-#find the percentage and grades of marks of plustwo students(kerala)
+#Find the percentage and grades of marks of plustwo students(kerala)
 
 mark=int(input("Enter the mark out of 1200:"))
 p=mark/1200*100
