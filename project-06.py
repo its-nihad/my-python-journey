@@ -1,4 +1,4 @@
-#celsius to fahrenheit converter
+#Celsius to fahrenheit converter
 
 celsius=int(input("Enter the celsius:"))
 fahrenheit=celsius*1.8+32
