@@ -1,4 +1,4 @@
-# To check whether the given word is palindrome
+# To check whether the given word is Palindrome
 
 data=input("Enter the word:")
 r=data[::-1]
