@@ -23,6 +23,7 @@
 
 '''
 
+
 #variable- the name given to the storing location   (eg-:num=5,a=10)
 #identifier- the name given to any programming element (eg-:variable,function name)
 #keyword- reserved words (eg-: if,for,while....)
