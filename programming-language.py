@@ -8,7 +8,7 @@
 * Algebric form
 *Forton
 eg-:
-    net salary= 1,00,000
+    net salary= 2,00,000
     new salary= net salary+10,000
 
 *COBOL - (Common Business Oriented Language)
